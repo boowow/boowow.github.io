@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人主页</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h2>我的主页</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link">首页</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">关于我</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#projects" class="nav-link">项目</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">联系</a>
+                    </li>
+                </ul>
+                <div class="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </div>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>你好，我是<span class="highlight">张三</span></h1>
+                    <p>全栈开发者 | 设计爱好者 | 技术分享者</p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn primary">查看项目</a>
+                        <a href="#contact" class="btn secondary">联系我</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://picsum.photos/400/400" alt="个人头像">
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title">关于我</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>我是一名热爱技术的全栈开发者，专注于Web开发和移动应用开发。拥有5年开发经验，擅长使用现代技术栈构建高性能、用户友好的应用程序。</p>
+                        <p>在业余时间，我喜欢研究新技术、分享技术文章，并参与开源项目贡献。</p>
+                        <div class="skills">
+                            <div class="skill">
+                                <h4>前端开发</h4>
+                                <p>HTML5, CSS3, JavaScript, React, Vue.js</p>
+                            </div>
+                            <div class="skill">
+                                <h4>后端开发</h4>
+                                <p>Node.js, Python, Java, PHP</p>
+                            </div>
+                            <div class="skill">
+                                <h4>数据库</h4>
+                                <p>MySQL, MongoDB, PostgreSQL</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2 class="section-title">我的项目</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <img src="https://picsum.photos/600/400?random=1" alt="电商网站项目截图">
+                        <div class="project-info">
+                            <h3>电商网站</h3>
+                            <p>基于React和Node.js构建的全栈电商平台，支持商品管理、购物车和支付功能。</p>
+                            <div class="project-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Node.js</span>
+                                <span class="tag">MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <img src="https://picsum.photos/600/400?random=2" alt="任务管理应用截图">
+                        <div class="project-info">
+                            <h3>任务管理应用</h3>
+                            <p>移动端优先的任务管理工具，支持任务分类、提醒和团队协作功能。</p>
+                            <div class="project-tags">
+                                <span class="tag">Vue.js</span>
+                                <span class="tag">Firebase</span>
+                                <span class="tag">PWA</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <img src="https://picsum.photos/600/400?random=3" alt="数据分析平台截图">
+                        <div class="project-info">
+                            <h3>数据分析平台</h3>
+                            <p>企业级数据可视化平台，支持实时数据监控和多维度分析报告。</p>
+                            <div class="project-tags">
+                                <span class="tag">D3.js</span>
+                                <span class="tag">Python</span>
+                                <span class="tag">PostgreSQL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">联系我</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>邮箱</h4>
+                                <p>zhangsan@example.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-github"></i>
+                            <div>
+                                <h4>GitHub</h4>
+                                <p>github.com/zhangsan</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-linkedin"></i>
+                            <div>
+                                <h4>LinkedIn</h4>
+                                <p>linkedin.com/in/zhangsan</p>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="您的姓名" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="您的邮箱" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="您的消息" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn primary">发送消息</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>我的主页</h3>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">首页</a>
+                    <a href="#about">关于</a>
+                    <a href="#projects">项目</a>
+                    <a href="#contact">联系</a>
+                </div>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 张三. 保留所有权利。</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
